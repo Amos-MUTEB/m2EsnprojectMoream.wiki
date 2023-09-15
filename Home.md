@@ -8,3 +8,6 @@ présentation du projet :
 
 # Infra cliente finale : 
 ![image](https://github.com/Amos-MUTEB/m2EsnprojectMoream/assets/46031574/e47538b9-59a8-4295-9509-321f363d876a)
+
+# Déploiement des services avec terraform
+![image](https://github.com/Amos-MUTEB/m2EsnprojectMoream/assets/46031574/8a3e9957-1337-4add-9bd3-6091c0163d69)
